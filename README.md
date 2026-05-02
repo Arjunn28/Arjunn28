@@ -1,4 +1,4 @@
-# Hey, I'm Arjun 👋
+# Hi, I'm Arjun!
 
 I'm a Data Analyst with 3 years in production AI and data systems at Target Corporation, transitioning into AI Engineering. I build things that actually run: autonomous agents, hybrid RAG pipelines, multimodal document tools, all deployed on real infrastructure, all at zero cost.
 
