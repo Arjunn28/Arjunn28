@@ -56,14 +56,6 @@ Ask a retail analytics question in plain English, get back SQL, results and a su
 
 ---
 
-## Currently
-
-- Wrapping up loose ends on the portfolio before the UT Austin MS program starts
-- Exploring multi-agent orchestration patterns
-- Open to **AI Engineer, ML Engineer and SWE roles** in the US (available from Summer 2026)
-
----
-
 ## Let's connect
 
 [🌐 Portfolio](https://ai-with-arjun.vercel.app) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/arjun-an/) &nbsp;|&nbsp; [📬 Email](mailto:arjunan28@gmail.com)
